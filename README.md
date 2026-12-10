@@ -1,25 +1,15 @@
-# Liuwei Gong — academic homepage
+# Liuwei Gong — Academic Homepage
 
-Source for [liuwei-gong.github.io](https://liuwei-gong.github.io/), a responsive academic homepage for Liuwei Gong.
+Source for [liuwei-gong.github.io](https://liuwei-gong.github.io/), a simple zero-build static homepage.
 
-## Content
+## Files
 
-- Academic profile and research interests
-- Articles and preprints with journal and arXiv links
-- Invited talks and teaching history
-- Self-hosted portrait and curriculum vitae
+- `index.html` — all page content (bio, publications, talks, teaching)
+- `style.css` — layout and typography
+- `liuwei-gong.jpg`, `liuwei-gong-cv.pdf`, `og.png` — photo, CV, and social preview image
 
-## Local development
+## Updating
 
-```bash
-npm ci
-npm run dev
-```
+Edit `index.html` directly (or replace `liuwei-gong-cv.pdf`) and push to `main`. GitHub Actions publishes the static files directly to GitHub Pages with no build step.
 
-The GitHub Pages build uses Next.js static export:
-
-```bash
-npm run build:github
-```
-
-The deploy workflow publishes the generated `out` directory through GitHub Pages whenever `main` is updated. In the repository settings, choose **GitHub Actions** as the Pages source.
+To preview locally, open `index.html` in a browser.
